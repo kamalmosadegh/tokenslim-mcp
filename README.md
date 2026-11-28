@@ -147,3 +147,7 @@ MIT — see [LICENSE](LICENSE). The TokenSlim library is MIT as well.
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/kamalmosadegh-tokenslim-mcp-xqumhp?v=1385d9011ebaf685930a4f5b7e6b994)](https://m8ven.ai/mcp/kamalmosadegh-tokenslim-mcp-xqumhp?s=readme)
 
+
+[![kamalmosadegh/tokenslim-mcp mcp server](https://glama.ai/mcp/servers/kamalmosadegh/tokenslim-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kamalmosadegh/tokenslim-mcp)
+
+mcp-name: io.github.kamalmosadegh/tokenslim-mcp
