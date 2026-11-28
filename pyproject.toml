@@ -2,6 +2,7 @@
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
+
 [project]
 name = "tokenslim-mcp"
 version = "0.1.0"
@@ -13,10 +14,9 @@ authors = [{ name = "Kamal Mosadegh" }]
 keywords = ["mcp", "model-context-protocol", "llm", "tokens", "context-window", "prompt-compression", "ai-agents"]
 dependencies = [
     "mcp<2",
-    # The TokenSlim library, installed from its GitHub release until the
-    # tokenslim-py distribution lands on PyPI (the name "tokenslim" on
-    # PyPI belongs to an unrelated project); import name is `tokenslim`.
-    "tokenslim @ git+https://github.com/kamalmosadegh/tokenslim@v0.1.0",
+    # The TokenSlim library, from PyPI (the name "tokenslim" on PyPI
+    # belongs to an unrelated project); import name is `tokenslim`.
+    "tokenslim-py>=0.1.0",
 ]
 
 [project.urls]
