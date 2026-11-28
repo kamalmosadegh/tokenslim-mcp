@@ -144,3 +144,6 @@ python -m pytest -q     # direct tool tests + a real MCP protocol test
 ## License
 
 MIT — see [LICENSE](LICENSE). The TokenSlim library is MIT as well.
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/kamalmosadegh-tokenslim-mcp-xqumhp?v=1385d9011ebaf685930a4f5b7e6b994)](https://m8ven.ai/mcp/kamalmosadegh-tokenslim-mcp-xqumhp?s=readme)
+
