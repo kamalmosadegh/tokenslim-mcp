@@ -28,21 +28,20 @@ same counts.
 ## Install
 
 ```bash
-pip install tokenslim-mcp        # once published; see below for source install
+pip install tokenslim-mcp
 ```
 
-From source (today):
+From source:
 
 ```bash
-git clone https://github.com/kamalmosadegh/tokenslim-mcp
-cd tokenslim-mcp
+git clone https://github.com/kamalmosadegh/tokenslim
+cd tokenslim/mcp
 pip install .
 ```
 
-The server depends on the TokenSlim library, which pip pulls from its
-GitHub release for now; a PyPI distribution named **tokenslim-py** is
-planned (the name "tokenslim" on PyPI belongs to an unrelated project).
-The import name is `tokenslim` either way.
+The server depends on the TokenSlim library (**tokenslim-py**, live on
+PyPI since v1.0.0; the name "tokenslim" on PyPI belongs to an unrelated
+project). The import name is `tokenslim` either way.
 
 ## Run
 
@@ -84,7 +83,7 @@ From a source checkout (no install):
 { "mcpServers": { "tokenslim": {
   "command": "python",
   "args": ["-m", "tokenslim_mcp.server"],
-  "cwd": "/path/to/tokenslim-mcp"
+  "cwd": "/path/to/tokenslim/mcp"
 } } }
 ```
 
@@ -119,10 +118,11 @@ compress + compact) cut a 2,150-token transcript to 592 (−72.5%, exact
 tiktoken); the ~98% figures on pathological inputs are mostly history
 compaction — deletion, not compression — and are labelled as such in
 the [library README](https://github.com/kamalmosadegh/tokenslim#real-benchmark-exact-tiktoken-counting).
+
 These four tools expose the individual steps; your mileage depends on
 how much of your context is tool output.
 
-## Honest limits (v0.1.0)
+## Honest limits (v1.0.0)
 
 - Stateless: no caching across calls in this version — the library's
   `TokenCache` is not exposed as a tool yet.
@@ -146,7 +146,6 @@ python -m pytest -q     # direct tool tests + a real MCP protocol test
 MIT — see [LICENSE](LICENSE). The TokenSlim library is MIT as well.
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/kamalmosadegh-tokenslim-mcp-xqumhp?v=1385d9011ebaf685930a4f5b7e6b994)](https://m8ven.ai/mcp/kamalmosadegh-tokenslim-mcp-xqumhp?s=readme)
-
 
 [![kamalmosadegh/tokenslim-mcp mcp server](https://glama.ai/mcp/servers/kamalmosadegh/tokenslim-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kamalmosadegh/tokenslim-mcp)
 
